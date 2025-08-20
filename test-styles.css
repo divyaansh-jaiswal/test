@@ -1,0 +1,23 @@
+.test-class {
+  color: red;
+  font-size: 16px;
+  margin: 10px;
+  padding: 5px;
+}
+
+/* Missing semicolon */
+.test-class-2 {
+  color: blue
+  font-weight: bold
+}
+
+/* Unused class */
+.unused-class {
+  background-color: yellow;
+}
+
+/* Inline styles should be avoided */
+.inline-styles {
+  color: #ff0000;
+  font-size: 14px;
+}
